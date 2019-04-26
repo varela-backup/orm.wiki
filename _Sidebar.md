@@ -1,0 +1,5 @@
+- Class
+  - Dialect
+  - Schema
+  - EntityManager
+  - Entity
