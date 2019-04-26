@@ -14,10 +14,10 @@ EntityManager
 
 ### Atributos <br name=1.1>
 
-- [ ] [_readonly_] Entity: [Entity_Vs_ManagerEntity](#Entity_Vs_ManagerEntity)
+- [ ] [_readonly_] Entity: [Entity_Vs_ManagerEntity](Parented-Class―Entity_Vs_ManagerEntity)
 
 ### Métodos <br name=1.2>
 
 - [ ] construtor([Schema](Class―Schema))
-- [ ] [_static_] build([Schema](Class―Schema)): [EntityManager_Vs_Schema](Class―EntityManager_Vs_Schema)
-  - [ ] Factory function que constroi uma classe do tipo [EntityManager_Vs_Schema](Class―EntityManager_Vs_Schema), fixando o parâmetro [Schema](Class―Schema) do construtor como um objeto fixo.
+- [ ] [_static_] build([Schema](Class―Schema)): [EntityManager_Vs_Schema](Parented-Class―EntityManager_Vs_Schema)
+  - [ ] Factory function que constroi uma classe do tipo [EntityManager_Vs_Schema](Parented-Class―EntityManager_Vs_Schema), fixando o parâmetro [Schema](Parented-Class―Schema) do construtor como um objeto fixo.

@@ -11,7 +11,7 @@ As classes que estendem de Dialect, permitem conexão com o banco de dados, cada
 
 ### Atributos <br name=1.1>
 
-- [ ] [_readonly_] typeof Schema: [Schema_Vs_Dialect](Class―Dialect)
+- [ ] [_readonly_] typeof Schema: [Schema_Vs_Dialect](Parented-Class―Schema_Vs_Dialect)
 
 ### Métodos <br name=1.2>
 
