@@ -3,3 +3,7 @@
   - [Schema](Class―Schema)
   - [EntityManager](Class―EntityManager)
   - [Entity](Class―Entity)
+  - Parented
+    - [Schema_Vs_Dialect](Parented-Class―Schema_Vs_Dialect)
+    - [EntityManager_Vs_Schema](Parented-Class―EntityManager_Vs_Schema)
+    - [Entity_Vs_ManagerEntity](Parented-Class―Entity_Vs_ManagerEntity)
