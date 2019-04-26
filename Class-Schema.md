@@ -3,16 +3,16 @@ Schema
 
 ...
 
-## Responsavel por: <a name="1">#</a>
+## Responsavel por: <br name=1>
 
 - [ ] Criar/Atualiza/conectar no esquema relacional do SGBD
 - [ ] Transformar EntityManagers em tabelas no SGBD
 
-### Atributos <a name="1.1">#</a>
+### Atributos <br name=1.1>
 
 - [ ] [_readonly_] EntityManager: [EntityManager_Vs_Schema](#EntityManager_Vs_Schema)
 
-### Métodos <a name="1.2">#</a>
+### Métodos <br name=1.2>
 
 - [ ] construtor([Dialect](#dialect))
 - [ ] [_static_] build([Dialect](#dialect)): [Schema_Vs_Dialect](#schema_Vs_dialect)
