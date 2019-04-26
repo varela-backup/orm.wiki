@@ -1,5 +1,5 @@
 - Class
-  - [Dialect](Class-Dialect)
-  - [Schema](Class-Schema)
-  - [EntityManager](Class-EntityManager)
-  - [Entity](Class-Entity)
+  - [Dialect](Class--Dialect)
+  - [Schema](Class--Schema)
+  - [EntityManager](Class--EntityManager)
+  - [Entity](Class--Entity)
