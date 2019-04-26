@@ -3,17 +3,17 @@ Entity
 
 ...
 
-## Responsavel por: <br name=1">
+## Responsavel por: <br name=1>
 
 - [ ] Alterar dados da entidade
 - [ ] Excluir a entidade
 - [ ] Relacionar a entidade com outras entidades
 
-### Atributos <br name=1.1">
+### Atributos <br name=1.1>
 
 - [ ] ...
 
-### Métodos <br name=1.2">
+### Métodos <br name=1.2>
 
 - [ ] construtor([EntityManager](#EntityManager))
 - [ ] [_static_] build([EntityManager](#EntityManager)): [Entity_Vs_EntityManager](#Entity_Vs_EntityManager)
