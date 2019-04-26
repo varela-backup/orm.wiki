@@ -18,6 +18,6 @@ EntityManager
 
 ### Métodos <br name=1.2>
 
-- [ ] construtor([Schema](#Schema))
-- [ ] [_static_] build([Schema](#Schema)): [EntityManager_Vs_Schema](#EntityManager_Vs_Schema)
-  - [ ] Factory function que constroi uma classe do tipo [EntityManager_Vs_Schema](#EntityManager_Vs_Schema), fixando o parâmetro [Schema](#Schema) do construtor como um objeto fixo.
+- [ ] construtor([Schema](Class―Schema))
+- [ ] [_static_] build([Schema](Class―Schema)): [EntityManager_Vs_Schema](Class―EntityManager_Vs_Schema)
+  - [ ] Factory function que constroi uma classe do tipo [EntityManager_Vs_Schema](Class―EntityManager_Vs_Schema), fixando o parâmetro [Schema](Class―Schema) do construtor como um objeto fixo.

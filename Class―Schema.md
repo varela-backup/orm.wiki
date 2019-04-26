@@ -10,10 +10,10 @@ Schema
 
 ### Atributos <br name=1.1>
 
-- [ ] [_readonly_] EntityManager: [EntityManager_Vs_Schema](#EntityManager_Vs_Schema)
+- [ ] [_readonly_] EntityManager: [EntityManager_Vs_Schema](Class―EntityManager_Vs_Schema)
 
 ### Métodos <br name=1.2>
 
-- [ ] construtor([Dialect](#dialect))
-- [ ] [_static_] build([Dialect](#dialect)): [Schema_Vs_Dialect](#schema_Vs_dialect)
-  - [ ] Factory function que constroi uma classe do tipo [Schema_Vs_Dialect](#schema_Vs_dialect), fixando o parâmetro [Dialect](#dialect) do construtor como um objeto fixo.
+- [ ] construtor([Dialect](Class―Dialect))
+- [ ] [_static_] build([Dialect](Class―Dialect)): [Schema_Vs_Dialect](Class―Dialect)
+  - [ ] Factory function que constroi uma classe do tipo [Schema_Vs_Dialect](Class―Dialect), fixando o parâmetro [Dialect](Class―Dialect) do construtor como um objeto fixo.

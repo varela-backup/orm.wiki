@@ -15,6 +15,6 @@ Entity
 
 ### Métodos <br name=1.2>
 
-- [ ] construtor([EntityManager](#EntityManager))
-- [ ] [_static_] build([EntityManager](#EntityManager)): [Entity_Vs_EntityManager](#Entity_Vs_EntityManager)
-  - [ ] Factory function que constroi uma classe do tipo [Entity_Vs_EntityManager](#Entity_Vs_EntityManager), fixando o parâmetro [EntityManager](#EntityManager) do construtor como um objeto fixo.
+- [ ] construtor([EntityManager](Class―EntityManager))
+- [ ] [_static_] build([EntityManager](Class―EntityManager)): [Entity_Vs_EntityManager](Parented Class―Entity_Vs_ManagerEntity)
+  - [ ] Factory function que constroi uma classe do tipo [Entity_Vs_EntityManager](Parented Class―Entity_Vs_ManagerEntity), fixando o parâmetro [EntityManager](Class―EntityManager) do construtor como um objeto fixo.
