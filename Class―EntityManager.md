@@ -18,6 +18,7 @@ EntityManager
 
 ### Métodos <br name=1.2>
 
-- [ ] construtor([Schema](Class―Schema))
+- [x] construtor([Schema](Class―Schema), name?: string)
+  - ~~Se o parâmetro `name` não for definido a classe automaticamente busca o nome da classe e a converte para um formato compreensivel para o banco de dados (utilizando [Dialect::sanitizeTableName](Class―Dialect#reviz)), os nomes `entity_manager` e `entity_manager_vs_schema` não são aceitos como nomes válidos, o que obriga a definição de um `name` caso o objeto criado não seja de uma class não anonima que extende [EntityManager](Class―EntityManager) ou [EntityManager_Vs_Schema](Class―EntityManager_Vs_Schema)~~.
 - [ ] [_static_] build([Schema](Class―Schema)): [EntityManager_Vs_Schema](Parented-Class―EntityManager_Vs_Schema)
-  - [ ] Factory function que constroi uma classe do tipo [EntityManager_Vs_Schema](Parented-Class―EntityManager_Vs_Schema), fixando o parâmetro [Schema](Parented-Class―Schema) do construtor como um objeto fixo.
+  - [x] Factory function que constroi uma classe do tipo [EntityManager_Vs_Schema](Parented-Class―EntityManager_Vs_Schema), fixando o parâmetro [Schema](Parented-Class―Schema) do construtor como um objeto fixo.
